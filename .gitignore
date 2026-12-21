@@ -1,0 +1,17 @@
+# Local secrets and machine-specific configuration
+.env
+.env.*
+config.local.php
+
+# XAMPP / PHP local artifacts
+*.log
+*.tmp
+*.swp
+*.bak
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
