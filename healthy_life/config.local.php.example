@@ -1,0 +1,11 @@
+<?php
+// Personal settings for this installation. Copy this file to config.local.php
+// (same folder as config.php) and fill in your own values.
+// config.local.php is not part of the project: do not upload it or hand it in.
+//
+// Generate the hash of your admin password with the PHP that comes with XAMPP:
+//   php -r "echo password_hash('your-password', PASSWORD_DEFAULT), PHP_EOL;"
+// then paste the printed line between the quotes below.
+
+define('ADMIN_USER', 'your-admin-username');
+define('ADMIN_PASS_HASH', '$2y$10$paste_the_generated_hash_here');
